@@ -1,0 +1,33 @@
+/* General font settings for the text */
+body {
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    color: #333; /* Default text color */
+    margin: 0;
+    padding: 0;
+}
+
+/* Title styles */
+h1, h2, h3, h4, h5, h6 {
+    color: #0056b3; /* Title color */
+    margin: 20px 0; /* Margin for titles */
+    padding: 0;
+}
+
+/* Paragraph and general text styles */
+p {
+    color: #555; /* Text color */
+    margin: 10px 0; /* Margin for paragraphs */
+    padding: 0;
+}
+
+/* General margin and padding reset for all elements */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+/* Set background color for the body */
+body {
+    background-color: beige;
+}
